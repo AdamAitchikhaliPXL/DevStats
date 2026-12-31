@@ -4,16 +4,16 @@ Public development activity for [@AdamAitchikhaliPXL](https://github.com/AdamAit
 
 ## Repository overview
 
-**13** original repositories | **0** stars | **0** forks received | **0** archived
+**14** original repositories | **0** stars | **0** forks received | **0** archived
 
 ### Primary language by repository
 
 | Language | Repositories | Share |
 | --- | ---: | ---: |
-| Unclassified | 6 | 46.2% |
-| C# | 4 | 30.8% |
-| HTML | 2 | 15.4% |
-| Python | 1 | 7.7% |
+| Unclassified | 7 | 50.0% |
+| C# | 4 | 28.6% |
+| HTML | 2 | 14.3% |
+| Python | 1 | 7.1% |
 
 ## Weekly activity
 
