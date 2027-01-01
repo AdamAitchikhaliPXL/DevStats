@@ -10,16 +10,17 @@ Public development activity for [@AdamAitchikhaliPXL](https://github.com/AdamAit
 
 | Language | Repositories | Share |
 | --- | ---: | ---: |
-| Unclassified | 7 | 50.0% |
+| Unclassified | 6 | 42.9% |
 | C# | 4 | 28.6% |
 | HTML | 2 | 14.3% |
 | Python | 1 | 7.1% |
+| Vue | 1 | 7.1% |
 
 ## Weekly activity
 
 | UTC period | Pushes | PR events | Reviews | Issue events | Activity |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 2026-W53 | 1 | 0 | 0 | 0 | `##########` |
+| 2026-W53 | 2 | 0 | 0 | 0 | `####################` |
 | 2026-W52 | 0 | 2 | 0 | 0 | `####################` |
 | 2026-W51 | 0 | 0 | 0 | 1 | `##########` |
 
@@ -27,7 +28,7 @@ Public development activity for [@AdamAitchikhaliPXL](https://github.com/AdamAit
 
 | UTC period | Pushes | PR events | Reviews | Issue events | Activity |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 2026-12 | 1 | 2 | 0 | 1 | `####################` |
+| 2026-12 | 2 | 2 | 0 | 1 | `####################` |
 
 ## Reading these numbers
 
